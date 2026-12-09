@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261208_125651
+TVBox 接口抓取报告  20261209_094636
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -31,10 +31,10 @@ TVBox 接口抓取报告  20261208_125651
   文件: tvbox/饭太硬3线.json
   成功URL: http://www.饭太硬.art/tv
 
-[魔蚁插件订阅] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/魔蚁插件订阅.json
-  成功URL: https://raw.githubusercontent.com/hoyittvggfh45/moytv/plugins/index.json
+[魔蚁插件订阅] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [饭太硬5线] okhttp/3.15
   状态: JSON
