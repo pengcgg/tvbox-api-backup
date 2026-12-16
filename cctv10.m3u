@@ -1,22 +1,22 @@
 #EXTM3U
-# generated_at=2026-12-17 00:56:54  (auto-refreshed by GitHub Actions)
+# generated_at=2026-12-17 07:54:25  (auto-refreshed by GitHub Actions)
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-chno="1" group-title="央视",CCTV-1 综合
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv1_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-9e3f8a16728899261e46012e50f11152&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv1_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-022a56c78141618881442e7097935c6b&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
 #EXTINF:-1 tvg-name="CCTV-2 财经" tvg-chno="2" group-title="央视",CCTV-2 财经
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv2_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-598fc542297f5ae573d83dffef00f00b&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv2_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-368644a0b1eb545f671772010b84176c&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
 #EXTINF:-1 tvg-name="CCTV-4 中文国际" tvg-chno="4" group-title="央视",CCTV-4 中文国际
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv4_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-5b0a7b1bd6353cd269d8905f2bf9286a&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv4_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-7cc3c30265ed743f6c39a9e08af30302&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
 #EXTINF:-1 tvg-name="CCTV-7 国防军事" tvg-chno="7" group-title="央视",CCTV-7 国防军事
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv7_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-9a5b8090206e8f5e33652766437f2931&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv7_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-cc500594c5c96e65f5d45f1719c60ca9&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
 #EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-chno="9" group-title="央视",CCTV-9 纪录
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv9_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-7e518a3c0bf5dc604a8f16eb48f28d49&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv9_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-71a13424bc94715faaa7c33930db6ce3&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
 #EXTINF:-1 tvg-name="CCTV-10 科教" tvg-chno="10" group-title="央视",CCTV-10 科教
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv10_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-752738d6d5b929e80b59064546636547&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv10_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-ad2c9da92e19158c85b06ed00557458e&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" tvg-chno="12" group-title="央视",CCTV-12 社会与法
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv12_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-59bafa90707271a8ad3293f7817293b6&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv12_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-f0b175c03e797139eeb4285e1ddb14e1&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
 #EXTINF:-1 tvg-name="CCTV-13 新闻" tvg-chno="13" group-title="央视",CCTV-13 新闻
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv13_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-eed17e084f67f0e386df8937d2e7adf4&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv13_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-609277085ff34f0aebf498a733c26232&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
 #EXTINF:-1 tvg-name="CCTV-17 农业农村" tvg-chno="17" group-title="央视",CCTV-17 农业农村
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv17_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-361d5534724e1d72b19f03c597bfb669&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv17_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-346e8543f4252cbc3b74c430d56e450b&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
 #EXTINF:-1 tvg-name="CCTV-4I 超高清" tvg-chno="4I" group-title="央视",CCTV-4I 超高清
-https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv4k_mhd.m3u8?auth_key=1797493500-1-9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7-7b3bd397fed3a7dfe7f44d56979cddb5&yid=9b1446b59717d3abbaaf7ecb190644b5098260fe061501c5ce64e53060e14db7
+https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv4k_mhd.m3u8?auth_key=1797518700-1-aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375-673e6d7617bef3f4ed07659092abf256&yid=aa02b2b424b0b92893a1dbfb0aaaf132f167852c9aab1aac87a8ff870a330375
